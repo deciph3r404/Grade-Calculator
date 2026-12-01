@@ -20,3 +20,15 @@ A simple, interactive web-based Grade Calculator built with HTML, CSS, and JavaS
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/](https://github.com/)<deciph3r404>/Grade-Calculator.git
+
+2. Navigate to the project folder:
+
+Bash
+cd Grade-Calculator
+3.  Run the project:
+Open index.html directly in any web browser.
+
+**Usage**
+Enter the marks or scores for each subject/assignment.
+Click the Calculate button.
+View your total score, percentage, and corresponding letter grade.
